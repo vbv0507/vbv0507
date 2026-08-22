@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=220&section=header&text=Vaibhav%20Rai&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=34&desc=Backend%20Developer%20%7C%20API%20Engineer%20%7C%20B.Tech%20IT&descAlignY=54&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&height=60&lines=Building+Production-Ready+REST+APIs+%F0%9F%9A%80;Node.js+%7C+MongoDB+%7C+Azure+%7C+Socket.io+%E2%98%81%EF%B8%8F;JWT+Auth+%7C+Cloud+Deployment+%7C+CI%2FCD+%F0%9F%94%90;Open+to+Backend+%26+SDE+Internships+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&height=60&lines=Building+Production-Ready+REST+APIs+%F0%9F%9A%80;Real-time+Systems+with+Node.js+%26+Socket.io+%E2%9A%A1;Shipping+AI+Agents+with+LangChain+%26+Gemini+%F0%9F%A4%96;JWT+Auth+%7C+Azure+%7C+CI%2FCD+%F0%9F%94%90;Open+to+Backend+%26+SDE+Internships+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB" alt="Typing SVG" />
 
 <br/>
 
@@ -24,9 +24,9 @@ const vaibhav = {
   location:   "Vadodara, Gujarat, India 🇮🇳",
   university: "Parul University (2023 – 2027)",
   languages:  ["C++", "JavaScript (ES6+)", "Python"],
-  focus:      ["REST API Design", "Real-time Systems", "Cloud Deployment", "DSA"],
-  currentlyBuilding: "Scalable server-side apps with Node.js, Express & MongoDB",
-  currentlyLearning: "LangChain, RAG pipelines & AI agent development",
+  focus:      ["REST API Design", "Real-time Systems", "Cloud Deployment", "AI Agents", "DSA"],
+  currentlyBuilding: "Scalable backend systems & AI-powered agents (Node.js, Express, MongoDB, LangChain, Gemini)",
+  currentlyLearning: "LangChain, RAG pipelines & multi-agent architectures",
   fun_fact:   "I debug in production and call it 'live testing' 😄",
 
   sayHi() {
@@ -90,10 +90,10 @@ vaibhav.sayHi();
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vbv0507&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00BFFF&icon_color=00BFFF&text_color=c9d1d9&rank_icon=github&cache_seconds=86400" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vbv0507&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00BFFF&text_color=c9d1d9&langs_count=8&cache_seconds=86400" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=vbv0507&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00BFFF&icon_color=00BFFF&text_color=c9d1d9&rank_icon=github&cache_seconds=86400" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vbv0507&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00BFFF&text_color=c9d1d9&langs_count=8&cache_seconds=86400" />
 
-<img src="https://streak-stats.demolab.com?user=vbv0507&theme=tokyonight&hide_border=true&background=0d1117&ring=00BFFF&fire=ff6e96&currStreakLabel=00BFFF&sideLabels=c9d1d9&dates=c9d1d9" />
+<img src="https://github-readme-streak-stats-eight.vercel.app?user=vbv0507&theme=tokyonight&hide_border=true&background=0d1117&ring=00BFFF&fire=ff6e96&currStreakLabel=00BFFF&sideLabels=c9d1d9&dates=c9d1d9" />
 
 </div>
 
@@ -101,7 +101,7 @@ vaibhav.sayHi();
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=vbv0507&theme=tokyonight&no-frame=true&no-bg=false&row=1&column=7&margin-w=8" />
+<img src="https://github-profile-trophy-winning.vercel.app/?username=vbv0507&theme=tokyonight&no-frame=true&no-bg=false&row=1&column=7&margin-w=8" />
 
 </div>
 
