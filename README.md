@@ -98,7 +98,7 @@ vaibhav.sayHi();
 | 🔬 Project | 📝 Description | 🛠️ Tech | 🔗 Links |
 |:---:|:---|:---:|:---:|
 | **📡 Monitorly** | Real-time API uptime monitoring platform — cron-based health checks, `p-limit` load testing, Socket.io live dashboard with room isolation, dedicated alerting logic, React frontend | `Node.js` `Express` `Socket.io` `MongoDB` `React` `Azure` | [GitHub](https://github.com/vbv0507/api-monitoring-system) · [Live](https://monitorly-ahcrd4h6bydndscw.centralindia-01.azurewebsites.net/) |
-| **🧭 Rolenova** | AI job aggregator with a GramJS/MTProto Telegram listener for live job channel updates, Gemini-powered match scoring, and a React dashboard | `Node.js` `Gemini AI` `GramJS` `MongoDB` `React` `Azure` | GitHub · Live |
+| **🧭 Rolenova** | AI job aggregator with a GramJS/MTProto Telegram listener for live job channel updates, Gemini-powered match scoring, and a React dashboard | `Node.js` `Gemini AI` `GramJS` `MongoDB` `React` `Azure` | [GitHub](https://github.com/vbv0507/jobfinder) · [Live](https://rolenova-api-bndkc6fqecftbfaw.centralindia-01.azurewebsites.net/login) |
 | **🔗 URL Shortener** | Production-ready shortener with custom aliases, QR codes, click analytics, JWT auth & Azure deployment | `Node.js` `Express` `MongoDB` `Azure` | [GitHub](https://github.com/vbv0507/url-shortener) · [Live](https://urlzap.me/) |
 | **🏘️ Society Management System** | Full-stack multi-tenant platform for notice publishing, maintenance tracking & complaint management | `Node.js` `Express` `MongoDB` `CSS3` | [GitHub](https://github.com/vbv0507/society-management-system) · [Live](https://mysystem.live/) |
 | **📝 WispNote** | Collaborative real-time notepad app (MERN), inspired by notepad.pw | `Node.js` `Express` `MongoDB` `React` `Azure` `Vercel` | GitHub · Live |
@@ -106,7 +106,7 @@ vaibhav.sayHi();
 
 </div>
 
-> 💡 *Monitorly, URL Shortener & Society Management System are live and deployed on Azure. Add repo/live links for Rolenova, WispNote & Traveloop once public.*
+> 💡 *Monitorly, Rolenova, URL Shortener & Society Management System are live and deployed on Azure. Add repo/live links for WispNote & Traveloop once public.*
 
 ---
 
