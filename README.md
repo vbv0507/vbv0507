@@ -26,6 +26,7 @@ const vaibhav = {
   languages:  ["C++", "JavaScript (ES6+)", "Python"],
   focus:      ["REST API Design", "Real-time Systems", "Cloud Deployment", "DSA"],
   currentlyBuilding: "Scalable server-side apps with Node.js, Express & MongoDB",
+  currentlyLearning: "LangChain, RAG pipelines & AI agent development",
   fun_fact:   "I debug in production and call it 'live testing' 😄",
 
   sayHi() {
@@ -57,10 +58,12 @@ vaibhav.sayHi();
 ### 🗄️ Databases
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### 💻 Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+### 🤖 AI / GenAI
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ### ☁️ Tools & Platforms
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
@@ -94,30 +97,32 @@ vaibhav.sayHi();
 
 | 🔬 Project | 📝 Description | 🛠️ Tech | 🔗 Links |
 |:---:|:---|:---:|:---:|
-| **📡 API Monitoring System** | Real-time API health monitoring with cron-based uptime checks, Socket.io live dashboard, incident alerting & Azure deployment | `Node.js` `Express` `Socket.io` `MongoDB` `Azure` | [GitHub](https://github.com/vbv0507/api-monitoring-system) · [Live](https://monitorly-ahcrd4h6bydndscw.centralindia-01.azurewebsites.net/) |
+| **📡 Monitorly** | Real-time API uptime monitoring platform — cron-based health checks, `p-limit` load testing, Socket.io live dashboard with room isolation, dedicated alerting logic, React frontend | `Node.js` `Express` `Socket.io` `MongoDB` `React` `Azure` | [GitHub](https://github.com/vbv0507/api-monitoring-system) · [Live](https://monitorly-ahcrd4h6bydndscw.centralindia-01.azurewebsites.net/) |
+| **🧭 Rolenova** | AI job aggregator with a GramJS/MTProto Telegram listener for live job channel updates, Gemini-powered match scoring, and a React dashboard | `Node.js` `Gemini AI` `GramJS` `MongoDB` `React` `Azure` | GitHub · Live |
 | **🔗 URL Shortener** | Production-ready shortener with custom aliases, QR codes, click analytics, JWT auth & Azure deployment | `Node.js` `Express` `MongoDB` `Azure` | [GitHub](https://github.com/vbv0507/url-shortener) · [Live](https://urlzap.me/) |
 | **🏘️ Society Management System** | Full-stack multi-tenant platform for notice publishing, maintenance tracking & complaint management | `Node.js` `Express` `MongoDB` `CSS3` | [GitHub](https://github.com/vbv0507/society-management-system) · [Live](https://mysystem.live/) |
+| **📝 WispNote** | Collaborative real-time notepad app (MERN), inspired by notepad.pw | `Node.js` `Express` `MongoDB` `React` `Azure` `Vercel` | GitHub · Live |
+| **🧳 Traveloop** | Full-stack MERN travel planning app — backend built solo | `Node.js` `Express` `MongoDB` `React` | GitHub · Live |
 
 </div>
 
-> 💡 *All 3 projects are live and deployed on Azure — check the links above!*
+> 💡 *Monitorly, URL Shortener & Society Management System are live and deployed on Azure. Add repo/live links for Rolenova, WispNote & Traveloop once public.*
 
 ---
 
 ## 🏆 Competitive Programming
 
 ```
-📍 LeetCode  — 524+ problems solved | Top 16.43% | Contest Rating: 1664
-📍 CodeChef  — Rating: 1412 (Div 3) | Global Rank: 42,290 | 26 Contests
-📍 GFG       — 171 problems solved  | Institute Rank: 69
-📍 Overall   — 600+ problems across CodeChef, Codeforces & AtCoder
-🏅 Best Rank — Global Rank 558 in CodeChef Starters 227 (36,000+ participants)
+📍 LeetCode  — 570+ problems solved | Top ~13% globally | Contest Rating: ~1694
+📍 CodeChef  — Global Rank 558 in Starters 227 (36,000+ participants)
+📍 Codeforces — Active participant
+📍 Overall   — 1,000+ problems solved across LeetCode, CodeChef & Codeforces
 ```
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Top_16.43%25-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/2303031080173/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-Rating_1412-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/vbvrai1407)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Top_~13%25-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/2303031080173/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-Global_Rank_558-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/vbvrai1407)
 [![GFG](https://img.shields.io/badge/GFG-Rank_69-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org/user/vbvrai1407)
 
 </div>
@@ -139,6 +144,7 @@ vaibhav.sayHi();
 
 ```
 🔥 System Design & Scalable Architecture
+🤖 LangChain, RAG pipelines & AI agent development
 ⚡ Advanced MongoDB — Aggregation Pipelines & Indexing
 ☁️  Azure App Service, Static Web Apps & CI/CD with GitHub Actions
 🧠 DSA — Grinding toward LeetCode Top 10%
