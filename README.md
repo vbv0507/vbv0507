@@ -120,11 +120,10 @@ vaibhav.sayHi();
 | **🔗 URL Shortener** | Production-ready shortener with custom aliases, QR codes, click analytics, JWT auth & Azure deployment | `Node.js` `Express` `MongoDB` `Azure` | [GitHub](https://github.com/vbv0507/url-shortener) · [Live](https://urlzap.me/) |
 | **🏘️ Society Management System** | Full-stack multi-tenant platform for notice publishing, maintenance tracking & complaint management | `Node.js` `Express` `MongoDB` `CSS3` | [GitHub](https://github.com/vbv0507/society-management-system) · [Live](https://mysystem.live/) |
 | **📝 WispNote** | Collaborative real-time notepad app (MERN), inspired by notepad.pw | `Node.js` `Express` `MongoDB` `React` `Azure` `Vercel` | GitHub · Live |
-| **🧳 Traveloop** | Full-stack MERN travel planning app — backend built solo | `Node.js` `Express` `MongoDB` `React` | GitHub · Live |
 
 </div>
 
-> 💡 *Monitorly, Rolenova, URL Shortener & Society Management System are live and deployed on Azure. Add repo/live links for WispNote & Traveloop once public.*
+> 💡 *Monitorly, Rolenova, URL Shortener & Society Management System are live and deployed on Azure. Add repo/live link for WispNote once public.*
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24&height=3" width="100%"/>
@@ -183,7 +182,7 @@ vaibhav.sayHi();
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vbv0507&bg_color=0d1117&color=00BFFF&line=00BFFF&point=ff6e96&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vbv0507&bg_color=0d1117&color=00BFFF&line=00BFFF&point=ff6e96&area=true&hide_border=true)](https://github.com/vbv0507)
 
 <!--START_SECTION:waka-->
 <!-- Optional: hook up github.com/athul/waka-readme or platane/snk for an animated
