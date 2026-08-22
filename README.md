@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=200&section=header&text=Vaibhav%20Rai&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Backend%20Developer%20%7C%20API%20Engineer%20%7C%20B.Tech%20IT&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=220&section=header&text=Vaibhav%20Rai&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=34&desc=Backend%20Developer%20%7C%20API%20Engineer%20%7C%20B.Tech%20IT&descAlignY=54&descSize=18" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&height=60&lines=Building+Production-Ready+REST+APIs+%F0%9F%9A%80;Node.js+%7C+MongoDB+%7C+Azure+%7C+Socket.io+%E2%98%81%EF%B8%8F;JWT+Auth+%7C+Cloud+Deployment+%7C+CI%2FCD+%F0%9F%94%90;Open+to+Backend+%26+SDE+Internships+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB" alt="Typing SVG" />
 
-<br/><br/>
+<br/>
 
 [![GitHub followers](https://img.shields.io/github/followers/vbv0507?style=for-the-badge&color=0891b2&labelColor=1c1917&logo=github)](https://github.com/vbv0507)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vaibhav-rai-ab6b17270)
-[![Email](https://img.shields.io/badge/Email-vbvrai1407-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vbvrai1407@gmail.com)
-![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=vbv0507.vbv0507&style=for-the-badge&color=0891b2&labelColor=1c1917)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1c1917)](https://linkedin.com/in/vaibhav-rai-ab6b17270)
+[![Email](https://img.shields.io/badge/Email-vbvrai1407-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1c1917)](mailto:vbvrai1407@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=vbv0507&style=for-the-badge&color=0891b2&labelColor=1c1917&label=PROFILE+VIEWS)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24&height=3" width="100%"/>
 
 </div>
-
----
 
 ## 🧠 About Me
 
@@ -37,9 +37,19 @@ const vaibhav = {
 vaibhav.sayHi();
 ```
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24&height=3" width="100%"/>
+</div>
 
 ## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,socketio,mongodb,postgresql,mysql,react,html,css,js,python,azure,git,github,postman,vscode&theme=dark&perline=8" />
+
+</div>
+
+<br/>
 
 ### ⚙️ Backend & APIs
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -72,7 +82,9 @@ vaibhav.sayHi();
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24&height=3" width="100%"/>
+</div>
 
 ## 📊 GitHub Stats
 
@@ -81,15 +93,21 @@ vaibhav.sayHi();
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vbv0507&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00BFFF&icon_color=00BFFF&text_color=c9d1d9&rank_icon=github&cache_seconds=86400" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vbv0507&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00BFFF&text_color=c9d1d9&langs_count=8&cache_seconds=86400" />
 
+<img src="https://streak-stats.demolab.com?user=vbv0507&theme=tokyonight&hide_border=true&background=0d1117&ring=00BFFF&fire=ff6e96&currStreakLabel=00BFFF&sideLabels=c9d1d9&dates=c9d1d9" />
+
 </div>
+
+### 🏅 Trophy Case
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=vbv0507&theme=tokyonight&hide_border=true&background=0d1117&ring=00BFFF&fire=ff6e96&currStreakLabel=00BFFF&sideLabels=c9d1d9&dates=c9d1d9)](https://git.io/streak-stats)
+<img src="https://github-profile-trophy.vercel.app/?username=vbv0507&theme=tokyonight&no-frame=true&no-bg=false&row=1&column=7&margin-w=8" />
 
 </div>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24&height=3" width="100%"/>
+</div>
 
 ## 🚀 Featured Projects
 
@@ -108,15 +126,17 @@ vaibhav.sayHi();
 
 > 💡 *Monitorly, Rolenova, URL Shortener & Society Management System are live and deployed on Azure. Add repo/live links for WispNote & Traveloop once public.*
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24&height=3" width="100%"/>
+</div>
 
 ## 🏆 Competitive Programming
 
 ```
-📍 LeetCode  — 570+ problems solved | Top ~13% globally | Contest Rating: ~1694
-📍 CodeChef  — Global Rank 558 in Starters 227 (36,000+ participants)
+📍 LeetCode   — 570+ problems solved | Top ~13% globally | Contest Rating: ~1694
+📍 CodeChef   — Global Rank 558 in Starters 227 (36,000+ participants)
 📍 Codeforces — Active participant
-📍 Overall   — 1,000+ problems solved across LeetCode, CodeChef & Codeforces
+📍 Overall    — 1,000+ problems solved across LeetCode, CodeChef & Codeforces
 ```
 
 <div align="center">
@@ -127,7 +147,9 @@ vaibhav.sayHi();
 
 </div>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24&height=3" width="100%"/>
+</div>
 
 ## 🎖️ Certifications
 
@@ -138,7 +160,9 @@ vaibhav.sayHi();
 | Computer Networks | NPTEL | [Verify](https://drive.google.com/file/d/1D0VeSXqIOYf3KjPYBIV99eE1BfvaL_cd/view) |
 | SQL | HackerRank | [Verify](https://drive.google.com/file/d/14EMTOzo3o8z_Zpr8bSRL_SpPzbcl_6nn/view) |
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24&height=3" width="100%"/>
+</div>
 
 ## 🌱 Currently Exploring
 
@@ -151,7 +175,9 @@ vaibhav.sayHi();
 🔌 WebSockets & Real-time Systems with Socket.io
 ```
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24&height=3" width="100%"/>
+</div>
 
 ## 📈 Contribution Graph
 
@@ -159,25 +185,30 @@ vaibhav.sayHi();
 
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vbv0507&bg_color=0d1117&color=00BFFF&line=00BFFF&point=ff6e96&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
+<!--START_SECTION:waka-->
+<!-- Optional: hook up github.com/athul/waka-readme or platane/snk for an animated
+     contribution snake here once a scheduled GitHub Action is set up on this repo. -->
+<!--END_SECTION:waka-->
+
 </div>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,24&height=3" width="100%"/>
+</div>
 
 ## 🤝 Let's Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vaibhav-rai-ab6b17270)
-[![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vbv0507)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vbvrai1407@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1c1917)](https://linkedin.com/in/vaibhav-rai-ab6b17270)
+[![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white&labelColor=1c1917)](https://github.com/vbv0507)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1c1917)](mailto:vbvrai1407@gmail.com)
 
 </div>
 
----
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=150&section=footer" width="100%"/>
 
 *⭐ If you find my projects useful, a star would mean a lot!*
 
