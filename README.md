@@ -1,5 +1,11 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="vbv0507's GitHub profile" src="dark_mode.svg" />
+</picture>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=220&section=header&text=Vaibhav%20Rai&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=34&desc=Backend%20Developer%20%7C%20API%20Engineer%20%7C%20B.Tech%20IT&descAlignY=54&descSize=18" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&height=60&lines=Building+Production-Ready+REST+APIs+%F0%9F%9A%80;Real-time+Systems+with+Node.js+%26+Socket.io+%E2%9A%A1;Shipping+AI+Agents+with+LangChain+%26+Gemini+%F0%9F%A4%96;JWT+Auth+%7C+Azure+%7C+CI%2FCD+%F0%9F%94%90;Open+to+Backend+%26+SDE+Internships+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB" alt="Typing SVG" />
