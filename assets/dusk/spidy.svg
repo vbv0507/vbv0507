@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="150" viewBox="0 0 180 50" role="img">
+<title>Spidy</title>
+<style>
+text{font-family:'DejaVu Sans',Verdana,sans-serif;font-weight:700}
+.m{font-family:'Liberation Mono',Consolas,monospace}
+
+.float{animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(2px)}}
+.packet{animation:move 4.5s linear infinite}
+@keyframes move{0%{transform:translateX(0);opacity:0}4%,29%{opacity:1}33%,100%{opacity:0;transform:translateX(51px)}}
+.trace{animation:slide 3s linear infinite}@keyframes slide{to{stroke-dashoffset:-80}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="0.6" height="0.6" fill="#51466f" /></pattern></defs><rect x="0" y="0" width="180" height="50" fill="#10252d" rx="4"/><rect x="0" y="0" width="180" height="50" fill="url(#grid)" /><text x="10" y="25" font-size="14" fill="#fff6e9" letter-spacing="-.5">Spidy</text><text x="11" y="38" font-size="6.6" fill="#70e6d5" class="m">Portfolio assistant</text><g class="float"><rect x="143" y="-5" width="1" height="18" fill="#70e6d5" /><g transform="translate(128 12)" ><g transform="scale(2)"><path fill="#70e6d5" d="M7 0h1v1h-1zM7 1h1v1h-1zM2 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM12 2h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM0 6h1v1h-1zM3 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM11 6h1v1h-1zM14 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM0 9h1v1h-1zM3 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM12 10h1v1h-1zM2 11h1v1h-1zM12 11h1v1h-1z"/>
+<path fill="#151a30" d="M4 5h1v1h-1zM5 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1z"/></g></g>
+</g><rect x="110" y="21" width="1" height="5" fill="#ffac80" /><rect x="108" y="23" width="5" height="1" fill="#ffac80" /><rect x="165" y="21" width="1" height="5" fill="#ffac80" /><rect x="163" y="23" width="5" height="1" fill="#ffac80" />
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="339" height="102" viewBox="0 0 113 34" role="img">
+<title>LeetCode</title>
+<style>
+text{font-family:'DejaVu Sans',Verdana,sans-serif;font-weight:700}
+.m{font-family:'Liberation Mono',Consolas,monospace}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="113" height="34" fill="#131326" rx="6"/><g transform="translate(8 6)" ><path d="M13 2L5 10Q2 14 7 18H15M8 7l7 1m-5 5h8" stroke="#ffda77" stroke-width="2" stroke-linejoin="round" fill="none"/></g>
+<text x="35" y="22" font-size="14" fill="#fff6e9" class="m">LeetCode</text>
+</svg>
