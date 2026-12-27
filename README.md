@@ -1,56 +1,25 @@
-<img src="assets/hero.svg" alt="Vaibhav Rai, backend developer, open to work" width="100%"/>
+# Vaibhav Rai
 
-[Portfolio](https://vbv.is-a.dev) | [LinkedIn](https://linkedin.com/in/vaibhav-rai-ab6b17270) | [LeetCode](https://leetcode.com/u/vbvrai1407/) | [vbvrai1407@gmail.com](mailto:vbvrai1407@gmail.com)
+I’m a backend developer and a B.Tech IT student graduating in 2027. I work on backend services and deployments at Vayux Systems. Before that, I built APIs at Network18, including support for managing sessions across devices.
 
-<img src="assets/terminal.svg" alt="Full stack developer intern at Vayux Systems, previously backend developer at Network18, B.Tech IT 2027" width="100%"/>
+I’m open to backend and systems engineering roles. [Email me](mailto:vbvrai1407@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vaibhav-rai-ab6b17270/) · [Portfolio](https://vbv.is-a.dev)
 
-## Systems I run
+## What I’ve built
 
-### [RoleNova](https://github.com/vbv0507/jobfinder): a job hunter that works while I sleep
+### [RoleNova](https://github.com/vbv0507/jobfinder) · [Live app](https://jobfinder-eight-phi.vercel.app/)
 
-It has scraped and evaluated 40,000+ jobs. [Try it](https://jobfinder-eight-phi.vercel.app).
+I built RoleNova so I could check one list instead of opening a dozen careers pages. It collects postings from company job boards, scores them against my preferences, and sends a ranked daily digest. So far, it’s evaluated **40,000+ postings**.
 
-<img src="assets/rolenova.svg" alt="RoleNova pipeline: collect, filter, queue, score, store, digest" width="100%"/>
+### [RepoSage](https://github.com/vbv0507/RepoSage)
 
-- Falls back from Cerebras to Groq, OpenRouter, DeepSeek and a local heuristic
-- Redis handles queuing, locks and caching, with an in-memory fallback
+“Where would I add a new endpoint?” is the kind of question I want answered when I open an unfamiliar repo. RepoSage finds similar code, follows imports, and checks Git history. It links back to the files so I can verify the answer.
 
-### [Monitorly](https://github.com/vbv0507/api-monitoring-system): API uptime monitoring
+I tested it on 18 questions and tracked how often it found the files I expected. That went from **21% to 53%**.
 
-Real-time Socket.IO dashboards, deduplicated down alerts and load testing. [Try it](https://api-monitoring-system-ed02.onrender.com/).
+### [Spidy](https://vbv.is-a.dev)
 
-<img src="assets/monitorly.svg" alt="Monitorly pipeline: schedule, ping, record, push, alert" width="100%"/>
+Spidy is the chat assistant on my portfolio. Try asking it *“How does RoleNova decide which jobs to send me?”* Guests have read-only access. When I sign in, I can also run actions in RoleNova and RepoSage from the same chat.
 
-### [RepoSage](https://github.com/vbv0507/RepoSage): ask a codebase questions
+---
 
-Parses code and Git history, then searches both. On my 18-question benchmark, expected-file recall rose from 21% to 53%.
-
-<img src="assets/reposage.svg" alt="RepoSage pipeline: ingest, parse, history, index, retrieve, answer" width="100%"/>
-
-### [Mock Interview Coach](https://github.com/vbv0507/mockinterview): practise out loud
-
-A spoken interview built from your resume, followed by a transcript-based report.
-
-<img src="assets/interview.svg" alt="Interview pipeline: upload, plan, speak, transcribe, report" width="100%"/>
-
-### [Spidy](https://vbv.is-a.dev): the agent in my portfolio
-
-Answers questions about my work and controls my other projects.
-
-<img src="assets/spidy.svg" alt="Spidy pipeline: ask, guard, route, retrieve, generate, stream" width="100%"/>
-
-## Where I've worked
-
-**Vayux Systems LLP**, full stack developer intern (Dec 2026 to present)<br/>
-Backend and DevOps: writing the backend and improving performance.
-
-**Network18**, backend developer, contract (Aug to Dec 2025)<br/>
-REST APIs, multi-device JWT auth with rotation and revocation, RBAC, and MySQL indexing that improved query efficiency by about 90%.
-
-## Toolbox
-
-<img src="assets/marquee.svg" alt="Node.js, Express, MongoDB, MySQL, Redis, LangChain, Python, FastAPI, Docker, GitHub Actions, Azure" width="100%"/>
-
-## Problem solving
-
-1,000+ problems across LeetCode, CodeChef and Codeforces. LeetCode Knight (1,863, top 6.02%). CodeChef global rank 558 in Starters 227.
+I’ve solved 1,000+ problems across [LeetCode](https://leetcode.com/u/vbvrai1407/), CodeChef, and Codeforces. I placed 558th worldwide in CodeChef Starters 227.
