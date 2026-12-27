@@ -1,25 +1,50 @@
-# Vaibhav Rai
+<a href="https://vbv.is-a.dev"><img src="assets/skyline.png" width="100%" alt="Vaibhav Rai — Backend developer building AI tools"></a>
 
-I’m a backend developer and a B.Tech IT student graduating in 2027. I work on backend services and deployments at Vayux Systems. Before that, I built APIs at Network18, including support for managing sessions across devices.
+<p align="center">
+  <a href="https://vbv.is-a.dev"><b>Portfolio ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/vaibhav-rai-ab6b17270/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/vbvrai1407/">LeetCode</a> &nbsp; · &nbsp;
+  <a href="mailto:vbvrai1407@gmail.com">Email me</a>
+</p>
 
-I’m open to backend and systems engineering roles. [Email me](mailto:vbvrai1407@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vaibhav-rai-ab6b17270/) · [Portfolio](https://vbv.is-a.dev)
+I’m Vaibhav, a full-stack intern at **Vayux Systems** and a B.Tech IT student graduating in 2027. At **Network18**, I built APIs for managing sign-ins across devices. I’m open to backend and systems engineering roles.
 
-## What I’ve built
+`Node.js` `Express` `Python` `FastAPI` `Redis` `MongoDB` `MySQL` `Docker`
 
-### [RoleNova](https://github.com/vbv0507/jobfinder) · [Live app](https://jobfinder-eight-phi.vercel.app/)
+## Selected projects
 
-I built RoleNova so I could check one list instead of opening a dozen careers pages. It collects postings from company job boards, scores them against my preferences, and sends a ranked daily digest. So far, it’s evaluated **40,000+ postings**.
+<img align="left" src="assets/nova.png" width="52" alt="">
 
-### [RepoSage](https://github.com/vbv0507/RepoSage)
+**[RoleNova](https://github.com/vbv0507/jobfinder)** &nbsp; [Live app ↗](https://jobfinder-eight-phi.vercel.app/)<br/>
+`Node.js` `Redis` `MongoDB`
 
-“Where would I add a new endpoint?” is the kind of question I want answered when I open an unfamiliar repo. RepoSage finds similar code, follows imports, and checks Git history. It links back to the files so I can verify the answer.
-
-I tested it on 18 questions and tracked how often it found the files I expected. That went from **21% to 53%**.
-
-### [Spidy](https://vbv.is-a.dev)
-
-Spidy is the chat assistant on my portfolio. Try asking it *“How does RoleNova decide which jobs to send me?”* Guests have read-only access. When I sign in, I can also run actions in RoleNova and RepoSage from the same chat.
+I got tired of checking the same careers pages every day. RoleNova checks them for me, scores openings against my preferences, and sends one ranked digest. It’s evaluated **40,000+ postings** so far.
 
 ---
 
-I’ve solved 1,000+ problems across [LeetCode](https://leetcode.com/u/vbvrai1407/), CodeChef, and Codeforces. I placed 558th worldwide in CodeChef Starters 227.
+<img align="left" src="assets/sage.png" width="52" alt="">
+
+**RepoSage** &nbsp; [Source ↗](https://github.com/vbv0507/RepoSage#readme)<br/>
+`Python` `AST parsing` `Git history`
+
+*Where would I add a new endpoint?* RepoSage traces imports and Git history to find similar code, then links to the files behind its answer. On my 18-question benchmark, expected-file recall rose from **21% to 53%**.
+
+<details>
+<summary>Preview the RepoSage workspace</summary>
+
+![RepoSage workspace with repository indexing, chat and module dependencies](assets/reposage-workspace.png)
+
+</details>
+
+---
+
+<img align="left" src="assets/spidy.png" width="52" alt="">
+
+**Spidy** &nbsp; [Ask Spidy ↗](https://vbv.is-a.dev)<br/>
+`ChromaDB` `RAG` `Server-sent events`
+
+I wired my portfolio chat into RoleNova and RepoSage. Visitors can ask about my work, and I can sign in to run project commands from the same chat.
+
+## Competitive programming
+
+**1,000+** problems solved across LeetCode, CodeChef and Codeforces. I reached **Knight** on [LeetCode](https://leetcode.com/u/vbvrai1407/) and placed **558th worldwide** in CodeChef Starters 227.
